@@ -25,4 +25,4 @@ GHST Labs finds the problems people work around, and builds the software that ma
 
 ### Bring a problem
 
-Something that should just work? Describe what you're running into, in Dutch or English, at **hello@ghstlabs.eu**. Security issues go to security@ghstlabs.eu.
+Something that should just work? Contact details are coming soon.

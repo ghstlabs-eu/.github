@@ -7,17 +7,20 @@
 
 GHST Labs finds the problems people work around, and builds the software that makes them disappear. An independent software lab from the Netherlands: open source, EU-first, and built in the public interest.
 
+### A workaround is a bug report nobody filed.
+
+Every workaround is a problem someone learned to live with. That's where GHST Labs starts.
+
+- **If you can't leave, it isn't yours.** You get the code, the access and the documentation. No licence keys, no hostage data, no lock-in. Any competent developer can take over.
+- **The best software gets forgotten.** Updates, backups and error reporting are part of the build from day one, so nobody has to chase them later. If you notice it, something went wrong.
+- **Fast to build isn't safe to run.** AI makes software cheap to start. Keeping it secure, tested and understood is still the actual work.
+- **Your data is not the product.** EU-first: European providers where possible, GDPR as the baseline, and built in the public interest, not for an exit.
+
 ### How the lab works
 
 - **Start from the problem, not the product.** Understand what people are actually working around before building anything.
 - **Build the smallest thing that solves it.** No bloat, no features nobody asked for.
 - **Leave it open.** Open source, so the solution outlasts the project and anyone can carry it further.
-
-### What you can count on
-
-- **Quiet by design.** Updates, backups and error reporting are part of the build from day one.
-- **Open by default.** You get the code, the access and the documentation. No licence keys, no hostage data, no lock-in.
-- **In the public interest.** European providers where possible, GDPR as the baseline, and your data treated as yours.
 
 ### From the lab
 
@@ -25,4 +28,4 @@ GHST Labs finds the problems people work around, and builds the software that ma
 
 ### Bring a problem
 
-Something that should just work? Contact details are coming soon.
+What are you working around? Contact details are coming soon.
